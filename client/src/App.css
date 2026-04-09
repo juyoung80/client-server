@@ -1,0 +1,73 @@
+.header{
+  margin:20px auto;
+  text-align: center;
+}
+
+.header a{
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  margin: 0 20px;
+}
+.header a:hover{
+  color: blue;
+}
+
+#center{
+  margin:20px auto;
+  padding:20px;
+  text-align: center;
+}
+
+/* 상품 목록 스타일*/
+.product-list{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+} 
+.product-list table{
+  width: 100%;
+  border-collapse: collapse;
+}
+.product-list th, .product-list td{
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+.product-list th{
+  background-color: #f2f2f2;
+} 
+.pro_area{
+  margin:30px auto 50px;
+  padding:20px 50px;
+  text-align: left;
+  border:1px solid #ddd;
+  width:300px;
+  border-radius:10px;
+}
+.btn{
+  border: 1px solid #1a6aff;
+  background-color: #1a6aff;
+  padding: 5px 20px;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  margin:0 8px;
+  cursor: pointer;  
+  font-weight: bold;
+}
+.btn_update{
+  border: 1px solid #1a6aff;
+  background-color: #fff;
+  color: #1a6aff;
+}
+.btn_delete{
+  border: 1px solid rgb(236, 44, 44);
+  background-color: rgb(243, 48, 48);
+}
+.btn_cancel{
+  border: 1px solid #333;
+  background-color: #fff;
+  color: #333;
+}
